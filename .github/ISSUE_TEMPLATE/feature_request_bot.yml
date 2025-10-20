@@ -1,0 +1,49 @@
+name: Feature request for Creating Bot
+description: Requesting change in role for Creating Bot
+title: "[Feature req]: Requesting Bot Admin priviledges"
+labels: ["enhancement"]
+assignees: 
+- samqi
+- samtehais
+
+body:
+  - type: markdown
+    attributes:
+      value: >
+        **Thanks :heart: for taking the time to fill out this feature request report!** We kindly ask that you search to
+        see if an issue [already exists](https://github.com/Sinar/kopitiam/issues?q=is%3Aissue+sort%3Acreated-desc+) for
+        your feature.
+  - type: textarea
+    attributes:
+      label: Feature Request: Bot Admin Privileges
+      description: |
+        Please update relevant info (username, #channelname and kopitiam link) and describe details.
+      value: |
+Provide @username the access to create bots. (Sysadmin access)
+This was requested in kopitiam #channelname channel wrt discussion of a bot for <describe bot purpose> 
+Kopitiam Link : https://     validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: Suggested Solution
+      description: >
+        Describe the solution you'd like. A clear and concise description of what you want to happen. If you have
+        considered alternatives, please describe them.
+      value: |
+        - Bot admin access
+
+    validations:
+      required: false
+
+
+  - type: textarea
+    attributes:
+      label: Additional Context
+      description: >
+        Describe the solution you'd like. A clear and concise description of what you want to happen. If you have
+        considered alternatives, please describe them.
+      value: |
+        <!--- NONE ... or Describe your solution here or Add any other context or screenshots about the request here.  --->
+    validations:
+      required: false
